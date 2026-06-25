@@ -1,7 +1,7 @@
 {
   "name": "practica2_jessica",
   "version": "1.0.0",
-  "description": "Proyecto tienda online",
+  "description": "",
   "main": "app.js",
   "type": "module",
   "scripts": {
